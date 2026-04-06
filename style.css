@@ -1,0 +1,15 @@
+body{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+.canvas{
+    display: flex;
+    flex-wrap: wrap;
+    border-style: dashed;
+    border-color: black;
+    height: 848px;
+    width: 848px;
+}
