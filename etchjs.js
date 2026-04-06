@@ -3,6 +3,11 @@ const clearCanvas = function(){
     pixels.forEach(pixel => canvas.removeChild(pixel))
 }
 
+const randomPercent = function(){
+    
+    return (Math.random()*100)
+}
+
 const canvas = document.body.querySelector(".canvas")
 const changeButton = document.body.querySelector("#change-button")
 const CANVASSIZE = canvas.clientHeight
@@ -54,5 +59,5 @@ function changePixelsPrompt(){
 }
 
 function colorPixel(e){
-    e.target.style.backgroundColor = "black"
+    e.target.style.backgroundColor = `rgb(${randomPercent()}, ${randomPercent()}, ${randomPercent()})`
 }
